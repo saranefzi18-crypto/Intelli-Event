@@ -163,7 +163,7 @@ Dans un autre terminal :
 ```bash
 cd evenement
 npm install
-ng serve
+npm start
 ```
 
 Ouvrir l'application dans le navigateur :
