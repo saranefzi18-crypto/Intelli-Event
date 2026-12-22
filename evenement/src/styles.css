@@ -1,142 +1,3 @@
-/*body {
-  margin: 0;
-  font-family: Arial;
-  background-color: #f4f4f4;
-}
-
-
-header {
-  background-color: black;
-  color: white;
-  padding: 10px;
-}
-
-header div {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-header img {
-  width: 70px;
-}
-
-header ul {
-  list-style: none;
-  display: flex;
-  gap: 10px;
-}
-
-header a {
-  color: white;
-  text-decoration: none;
-}
-
-header a:hover {
-  color: orange;
-}
-
-
-.home {
-  text-align: center;
-  padding: 20px;
-}
-
-.home img {
-  width: 200px;
-  margin: 20px 0;
-}
-
-.home p {
-  width: 70%;
-  margin: auto;
-  margin-bottom: 10px;
-}
-
-
-section {
-  padding: 20px;
-}
-
-section div {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-}
-
-section img {
-  width: 220px;
-  height: 140px;
-  border-radius: 10px;
-}
-
-section img:hover {
-  transform: scale(1.05);
-}
-
-
-h1,h2 {
-  text-align: center;
-}
-
-
-.div-form {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-top: 50px;
-}
-
-input, select {
-  width: 250px;
-  padding: 8px;
-  margin: 5px;
-}
-
-button, .cree {
-  width: 260px;
-  padding: 10px;
-  background-color: orange;
-  border: none;
-  color: white;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: darkorange;
-}
-
-table {
-  width: 80%;
-  margin: auto;
-  border-collapse: collapse;
-}
-
-th, td {
-  padding: 10px;
-  text-align: center;
-}
-
-footer {
-  background-color: black;
-  color: white;
-  display: flex;
-  justify-content: space-around;
-  padding: 15px;
-}
-
-footer a {
-  color: white;
-}
-
-footer a:hover {
-  color: orange;
-}*/
-
-
-/* ================= GLOBAL ================= */
-
 *{
     margin: 0;
     padding: 0;
@@ -149,8 +10,6 @@ body{
     color: #1e1e2f;
     overflow-x: hidden;
 }
-
-/* ================= HEADER ================= */
 
 header{
     width: 100%;
@@ -227,8 +86,6 @@ header input:focus{
     box-shadow: 0 0 0 4px rgba(244,18,203,0.15);
 }
 
-/* ================= HOME ================= */
-
 .home{
     min-height: 80vh;
     text-align: center;
@@ -265,8 +122,6 @@ header input:focus{
     margin-top: 15px;
 }
 
-/* ================= SLIDER ================= */
-
 section div:first-child{
     display: flex;
     gap: 20px;
@@ -287,8 +142,6 @@ section div:first-child img{
 section div:first-child img:hover{
     transform: scale(1.04);
 }
-
-/* ================= CATEGORY ================= */
 
 section{
     padding: 30px;
@@ -330,8 +183,6 @@ section a img:hover{
     transform: translateY(-10px);
     box-shadow: 0 15px 35px rgba(244,18,203,0.25);
 }
-
-/* ================= FORMS ================= */
 
 .div-form,
 form{
@@ -397,8 +248,6 @@ button:hover{
     box-shadow: 0 12px 25px rgba(244,18,203,0.3);
 }
 
-/* ================= TABLES ================= */
-
 table{
     width: 100%;
     border-collapse: collapse;
@@ -437,8 +286,6 @@ tr:hover{
 .cree:hover{
     background: #15803d;
 }
-
-/* ================= FOOTER ================= */
 
 footer{
     background: linear-gradient(to right,#0f172a,#111827);
@@ -479,8 +326,6 @@ fieldset{
     border: 1px solid rgba(255,255,255,0.15);
 }
 
-/* ================= ANIMATION ================= */
-
 @keyframes fadeUp{
     from{
         opacity: 0;
@@ -502,8 +347,6 @@ fieldset{
         transform: scale(1);
     }
 }
-
-/* ================= RESPONSIVE ================= */
 
 @media(max-width:1000px){
 
@@ -546,8 +389,6 @@ fieldset{
     }
 }
 
-/* ================= FIX EVENT IMAGES GRID ================= */
-
 section > div {
     display: flex;
     flex-wrap: wrap;
@@ -584,7 +425,6 @@ nav ul li a:hover {
     box-shadow: 0 10px 20px rgba(244,18,203,0.3);
 }
 
-/* ===== Section commentaires ===== */
 .comment-section {
   margin-top: 30px;
   padding: 20px;
@@ -599,7 +439,6 @@ nav ul li a:hover {
   color: #333;
 }
 
-/* Liste des commentaires */
 .comment-item {
   background: white;
   padding: 12px 15px;
@@ -620,7 +459,6 @@ nav ul li a:hover {
   margin-top: 5px;
 }
 
-/* textarea + button */
 .comment-form {
   margin-top: 15px;
   display: flex;
@@ -655,14 +493,3 @@ nav ul li a:hover {
 .comment-form button:hover {
   background: #43a047;
 }
-
-
-
-
-
-
-
-
-
-
-
