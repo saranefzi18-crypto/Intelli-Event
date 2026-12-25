@@ -182,7 +182,7 @@ http://localhost:4200
   ![Home](./evenement/src/assets/pageAcceuil1.png).
 
   ### Espace Administrateur - Page login
-  ![Login](./evenement/src/assets/PageConnection.png).
+  ![Login](./evenement/src/assets/PagaConnection.png).
 
   ### Espace Utilisateur - Page d'inscription
   ![Inscription](./evenement/src/assets/PageInscription.png).
@@ -191,9 +191,9 @@ http://localhost:4200
   ![Listes des utilisateurs](./evenement/src/assets/ListesDesUtlAdmin.png).
 
   ### Espace Administrateur - Gestion des Evenements
-  ![Listes des evenements](./evenement/src/assets/ListesDesEvenAdmin.png).
+  ![Listes des evenements](./evenement/src/assets/ListeDesEvenAdmin.png).
 
-  ### Espace Administrateur - Gestion des Categories
+  ### Espace Administrateur - Gestion des Categories et des commentaires
   ![Listes des catalogues](./evenement/src/assets/ListCatComAdmin.png).
 
   ### Espace Organisateur - Listes des evenements
