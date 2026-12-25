@@ -172,6 +172,45 @@ Ouvrir l'application dans le navigateur :
 http://localhost:4200
 ```
 
+📸 Captures d'écran
+
+<details>
+  <summary>Cliquez ici pour voir les interfaces de l'application</summary>
+  
+  ### Espace Utilisateur - Page d'Acceuil
+  ![Home](./evenement/src/assets/pageAcceuil.png).
+  ![Home](./evenement/src/assets/pageAcceuil1.png).
+
+  ### Espace Administrateur - Page login
+  ![Login](./evenement/src/assets/PageConnection.png).
+
+  ### Espace Utilisateur - Page d'inscription
+  ![Inscription](./evenement/src/assets/PageInscription.png).
+
+  ### Espace Administrateur - Gestion des Utilisateurs de platforme
+  ![Listes des utilisateurs](./evenement/src/assets/ListesDesUtlAdmin.png).
+
+  ### Espace Administrateur - Gestion des Evenements
+  ![Listes des evenements](./evenement/src/assets/ListesDesEvenAdmin.png).
+
+  ### Espace Administrateur - Gestion des Categories
+  ![Listes des catalogues](./evenement/src/assets/ListCatComAdmin.png).
+
+  ### Espace Organisateur - Listes des evenements
+  ![Listes des Evenements](./evenement/src/assets/ListEventOrg.png).
+
+  ### Espace Organisateur - Gestion des reservations
+  ![Reservations](./evenement/src/assets/ReservationOrg.png).
+
+  ### Espace Organisateur - Gestion des evenements
+  ![Ajout event](./evenement/src/assets/Gs1.png).
+  ![Modifier event](./evenement/src/assets/GSs2.png).
+
+  ### Espace Participant - Détail Evènement et reservation
+  ![Détail event(./evenement/src/assets/Reserv1.png).
+  ![Reservation event](./evenement/src/assets/Reserv2.png).
+  
+
 ## 🔮 8. Perspectives d'évolution
 
 Intelli-Event est un projet évolutif. Plusieurs améliorations sont envisagées afin d'enrichir ses fonctionnalités et d'offrir une plateforme culturelle plus complète.
