@@ -210,7 +210,6 @@ http://localhost:4200
   ![Détail event(./evenement/src/assets/Reserv1.png).
   ![Reservation event](./evenement/src/assets/Reserv2.png).
 </details>
----
 
 ## 🔮 9. Perspectives d'évolution
 
