@@ -171,8 +171,8 @@ Ouvrir l'application dans le navigateur :
 ```text
 http://localhost:4200
 ```
-
-📸 Captures d'écran
+---
+## 📸 8. Captures d'écran
 
 <details>
   <summary>Cliquez ici pour voir les interfaces de l'application</summary>
@@ -209,7 +209,7 @@ http://localhost:4200
   ### Espace Participant - Détail Evènement et reservation
   ![Détail event(./evenement/src/assets/Reserv1.png).
   ![Reservation event](./evenement/src/assets/Reserv2.png).
-  
+---
 
 ## 🔮 8. Perspectives d'évolution
 
