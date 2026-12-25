@@ -197,7 +197,7 @@ http://localhost:4200
   ![Listes des catalogues](./evenement/src/assets/ListCatComAdmin.png).
 
   ### Espace Organisateur - Listes des evenements
-  ![Listes des Evenements](./evenement/src/assets/ListEventOrg.png).
+  ![Listes des Events](./evenement/src/assets/ListEventOrg.png).
 
   ### Espace Organisateur - Gestion des reservations
   ![Reservations](./evenement/src/assets/ReservationOrg.png).
