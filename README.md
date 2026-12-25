@@ -209,15 +209,16 @@ http://localhost:4200
   ### Espace Participant - Détail Evènement et reservation
   ![Détail event(./evenement/src/assets/Reserv1.png).
   ![Reservation event](./evenement/src/assets/Reserv2.png).
+</details>
 ---
 
-## 🔮 8. Perspectives d'évolution
+## 🔮 9. Perspectives d'évolution
 
 Intelli-Event est un projet évolutif. Plusieurs améliorations sont envisagées afin d'enrichir ses fonctionnalités et d'offrir une plateforme culturelle plus complète.
 
 Les prochaines versions pourront intégrer un système de paiement sécurisé, des statistiques avancées, des notifications en temps réel et des fonctionnalités de personnalisation selon les préférences des participants.
 
-## 👩‍💻 9. Auteur
+## 👩‍💻 10. Auteur
 
 **Projet académique : Intelli-Event**
 
