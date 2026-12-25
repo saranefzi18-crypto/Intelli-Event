@@ -207,7 +207,7 @@ http://localhost:4200
   ![Modifier event](./evenement/src/assets/GSs2.png).
 
   ### Espace Participant - Détail Evènement et reservation
-  ![Détail event(./evenement/src/assets/Reserv1.png).
+  ![Détail event](./evenement/src/assets/Reserv1.png).
   ![Reservation event](./evenement/src/assets/Reserv2.png).
 </details>
 
